@@ -1,0 +1,19 @@
+# dbt
+target/
+dbt_packages/
+logs/
+
+# Sensitive files - DO NOT commit
+airbnb_snowflake/profiles.yml
+
+# dbt user config
+airbnb_snowflake/.user.yml
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+.venv/
+__pycache__/
+*.pyc

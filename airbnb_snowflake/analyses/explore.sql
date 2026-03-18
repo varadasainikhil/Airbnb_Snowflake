@@ -1,0 +1,1 @@
+DESCRIBE TABLE airbnb.gold.obt;
